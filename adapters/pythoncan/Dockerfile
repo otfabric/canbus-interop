@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: MIT
-# canbus-interop adapter: python-can 4.6.1 (LGPL-3.0-only).
+# canbus-interop adapter: python-can 4.7.0 (LGPL-3.0-only).
 # Build context: the repository root (make image-pythoncan).
 
 ARG BASE_REGISTRY=docker.io/library
-FROM ${BASE_REGISTRY}/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753
+FROM ${BASE_REGISTRY}/python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 
 ARG ADAPTER_VERSION=dev
-ENV UPSTREAM_REVISION=702ec3eb79530b9242a1167c049cfe2cfec235e5 \
+ENV UPSTREAM_REVISION=397cd0cf296bf4500c1a746adf6a8575bb9f5dcd \
     ADAPTER_VERSION=${ADAPTER_VERSION} \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
@@ -31,7 +31,7 @@ RUN printf '#!/bin/sh\nexec python3 /opt/canbus-interop/adapter.py "$@"\n' > /us
     && chmod 0755 /usr/local/bin/canbus-interop
 
 LABEL org.opencontainers.image.source="https://github.com/otfabric/canbus-interop" \
-      org.opencontainers.image.description="canbus-interop adapter: python-can 4.6.1" \
+      org.opencontainers.image.description="canbus-interop adapter: python-can 4.7.0" \
       org.opencontainers.image.version="${ADAPTER_VERSION}" \
       org.opencontainers.image.licenses="MIT AND LGPL-3.0-only"
 

@@ -10,9 +10,9 @@ Run by CI natively on GitHub's arm64 runner (every suite, CAN XL included, kerne
 | Adapter | Upstream | Version | Revision |
 |---|---|---|---|
 | canmatrix | canmatrix | 1.3.3 | `b79a35dd16cf` |
-| cantools | cantools | 45.1.1 | `fcf23da23c16` |
+| cantools | cantools | 46.0.0 | `eea4d5588f2f` |
 | canutils | linux-can/can-utils | v2025.01 | `01083a64ebf2` |
-| pythoncan | python-can | 4.6.1 | `702ec3eb7953` |
+| pythoncan | python-can | 4.7.0 | `397cd0cf296b` |
 | pythoncanisotp | python-can-isotp | 2.0.7 | `4a672cecb8b5` |
 | scapy | scapy | 2.8.0 | `e2e35c07bce2` |
 | socketcanrs | socketcan-rs | 4.0.0 | `cfa0d101a8c2` |
@@ -143,12 +143,12 @@ Run by CI natively on GitHub's arm64 runner (every suite, CAN XL included, kerne
 | dbc | decode-arxml-dbc-pdu-offset | cantools → canmatrix | ✅ | 48 values agree |
 | dbc | arxml-pdu-offset | cantools → canmatrix | ⚠️ | signal A of a PDU at frame byte 2 decodes as cantools=17, canmatrix=17 (AUTOSAR: 51 = byte 2); an oracle ignores PDU-TO-FRAME-MAPPING START-POSITION (tests/know |
 | logs | read-asc | pythoncan | ✅ | 114 frames read as committed |
-| logs | round-trip-asc | pythoncan | ✅ | 114 of 114 frames back; lossy as documented in docs/LOG_FORMATS.md; matches the committed reading |
+| logs | round-trip-asc | pythoncan | ✅ | 114 of 114 frames back; lossless; matches the committed reading |
 | logs | read-blf | pythoncan | ✅ | 114 frames read as committed |
 | logs | round-trip-blf | pythoncan | ✅ | 114 of 114 frames back; lossless; matches the committed reading |
 | logs | round-trip-csv | pythoncan | ⚠️ | 34 of 114 frames survive unchanged (docs/LOG_FORMATS.md) |
-| logs | read-trc | pythoncan | ✅ | 18 frames read as committed |
-| logs | round-trip-trc | pythoncan | ✅ | 18 of 114 frames back; lossy as documented in docs/LOG_FORMATS.md; matches the committed reading |
+| logs | read-trc | pythoncan | ✅ | 114 frames read as committed |
+| logs | round-trip-trc | pythoncan | ✅ | 114 of 114 frames back; lossless; matches the committed reading |
 | slcan | standard | pythoncan → pythoncan | ✅ | 27 frames |
 | slcan | extended | pythoncan → pythoncan | ✅ | 36 frames |
 | slcan | remote | pythoncan → pythoncan | ✅ | 8 frames |

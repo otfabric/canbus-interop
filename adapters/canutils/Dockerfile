@@ -10,7 +10,7 @@
 
 ARG BASE_REGISTRY=docker.io/library
 
-FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8 AS build
+FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c AS build
 ARG CAN_UTILS_VERSION=v2025.01
 ARG CAN_UTILS_SHA256=88b30feace372c4a61e6adb2534791c0cfba6123ebcca7f59bbb76580d4a6915
 RUN apt-get update \
@@ -27,7 +27,7 @@ RUN curl -fsSLo can-utils.tar.gz "https://github.com/linux-can/can-utils/archive
     && cp LICENSES/* /out/licenses/ \
     && cp /src/can-utils.tar.gz "/out/src/can-utils-${CAN_UTILS_VERSION}.tar.gz"
 
-FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8
+FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 ARG ADAPTER_VERSION=dev
 ENV UPSTREAM_VERSION=v2025.01 \
     UPSTREAM_REVISION=01083a64ebf28cc716efe2d2fd51c141042ae34b \

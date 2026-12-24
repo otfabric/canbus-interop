@@ -58,7 +58,7 @@ decodes them with cantools after canmatrix converts them to DBC.
 | `pdu-offset.arxml` | A PDU mapped at byte 2 of its frame (`PDU-TO-FRAME-MAPPING` `START-POSITION` 16) |
 | `multiplexed.arxml` | `MULTIPLEXED-I-PDU`s: a 4-bit Intel selector (`SELECTOR-FIELD-START-POSITION` 0) with a `STATIC-PART` and three `DYNAMIC-PART-ALTERNATIVE`s (one `INITIAL-DYNAMIC-PART`), an 8-bit Motorola selector at 7 with two; every alternative also maps the selector field (cantools requires it). Vectors cover each selector code and an undescribed one |
 
-What both oracles (cantools 45.1.1, canmatrix 1.3.3) read the same way:
+What both oracles (cantools 46.0.0, canmatrix 1.3.3) read the same way:
 
 * `START-POSITION` of an `I-SIGNAL-TO-I-PDU-MAPPING` is the DBC start bit, in
   both byte orders (a 12-bit `MOST-SIGNIFICANT-BYTE-FIRST` signal at 20 is
@@ -100,7 +100,7 @@ Where they fall short, so a consumer cannot use them as oracles:
 ## Logs (`fixtures/logs/`)
 
 `frames.jsonl` (the frames of `fixtures/frames/mixed`, `fd` and `remote`,
-1 ms apart) written by python-can 4.6.1 as `frames.asc`, `frames.blf` and
+1 ms apart) written by python-can 4.7.0 as `frames.asc`, `frames.blf` and
 `frames.trc`, and `<format>.read.jsonl`, python-can's reading of each file,
 losses included. Regenerate with `scripts/gen-log-fixtures.sh`; the
 self-test (suite `logs`) checks that each file reads back as committed. The

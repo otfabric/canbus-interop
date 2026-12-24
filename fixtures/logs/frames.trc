@@ -17,20 +17,116 @@
 ;   |         |       |  |    |      |  |  |    |
 ;---+-- ------+------ +- +- --+----- +- +- +--- +- -- -- -- -- -- -- --
       0         0.000 DT  1     0000 Rx -  0    
-      1         3.000 DT  1  0000000 Rx -  0    
-      2         4.000 DT  1     0000 Rx -  1    11
-      3         7.000 DT  1  0000000 Rx -  4    11 22 33 44
-      4         8.000 DT  1     0000 Rx -  2    11 22
-      5        11.000 DT  1  0000000 Rx -  8    11 22 33 44 55 66 77 88
-      6        12.000 DT  1     0000 Rx -  3    11 22 33
-      7        15.000 DT  1  0000123 Rx -  3    34 45 56
-      8        16.000 DT  1     0000 Rx -  4    11 22 33 44
-      9        19.000 DT  1  0000123 Rx -  7    34 45 56 67 78 89 9A
-     10        20.000 DT  1     0000 Rx -  5    11 22 33 44 55
-     11        23.000 DT  1 12345678 Rx -  2    89 9A
-     12        24.000 DT  1     0000 Rx -  6    11 22 33 44 55 66
-     13        27.000 DT  1 12345678 Rx -  6    89 9A AB BC CD DE
-     14        28.000 DT  1     0000 Rx -  7    11 22 33 44 55 66 77
-     15        31.000 DT  1 1FFFFFFF Rx -  1    10
-     16        32.000 DT  1     0000 Rx -  8    11 22 33 44 55 66 77 88
-     17        34.000 DT  1 1FFFFFFF Rx -  5    10 21 32 43 54
+      1         1.000 FD  1     0456 Rx -  0    
+      2         2.000 RR  1     0321 Rx -  0    
+      3         3.000 DT  1  0000000 Rx -  0    
+      4         4.000 DT  1     0000 Rx -  1    11
+      5         5.000 FD  1     0456 Rx -  4    67 78 89 9A
+      6         6.000 RR  1     0321 Rx -  1    
+      7         7.000 DT  1  0000000 Rx -  4    11 22 33 44
+      8         8.000 DT  1     0000 Rx -  2    11 22
+      9         9.000 FD  1     0456 Rx -  8    67 78 89 9A AB BC CD DE
+     10        10.000 RR  1     0321 Rx -  4    
+     11        11.000 DT  1  0000000 Rx -  8    11 22 33 44 55 66 77 88
+     12        12.000 DT  1     0000 Rx -  3    11 22 33
+     13        13.000 FD  1     0456 Rx -  12   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE
+     14        14.000 RR  1     0321 Rx -  8    
+     15        15.000 DT  1  0000123 Rx -  3    34 45 56
+     16        16.000 DT  1     0000 Rx -  4    11 22 33 44
+     17        17.000 FB  1     0456 Rx -  0    
+     18        18.000 RR  1  1ABCDE0 Rx -  0    
+     19        19.000 DT  1  0000123 Rx -  7    34 45 56 67 78 89 9A
+     20        20.000 DT  1     0000 Rx -  5    11 22 33 44 55
+     21        21.000 FB  1     0456 Rx -  4    67 78 89 9A
+     22        22.000 RR  1  1ABCDE0 Rx -  1    
+     23        23.000 DT  1 12345678 Rx -  2    89 9A
+     24        24.000 DT  1     0000 Rx -  6    11 22 33 44 55 66
+     25        25.000 FB  1     0456 Rx -  8    67 78 89 9A AB BC CD DE
+     26        26.000 RR  1  1ABCDE0 Rx -  4    
+     27        27.000 DT  1 12345678 Rx -  6    89 9A AB BC CD DE
+     28        28.000 DT  1     0000 Rx -  7    11 22 33 44 55 66 77
+     29        29.000 FB  1     0456 Rx -  12   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE
+     30        30.000 RR  1  1ABCDE0 Rx -  8    
+     31        31.000 DT  1 1FFFFFFF Rx -  1    10
+     32        32.000 DT  1     0000 Rx -  8    11 22 33 44 55 66 77 88
+     33        33.000 FD  1 1F0000AA Rx -  0    
+     34        34.000 DT  1 1FFFFFFF Rx -  5    10 21 32 43 54
+     35        35.000 FD  1 1F0000AA Rx -  4    BB CC DD EE
+     36        36.000 FD  1 1F0000AA Rx -  8    BB CC DD EE FF 10 21 32
+     37        37.000 FD  1 1F0000AA Rx -  12   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42
+     38        38.000 FB  1 1F0000AA Rx -  0    
+     39        39.000 FB  1 1F0000AA Rx -  4    BB CC DD EE
+     40        40.000 FB  1 1F0000AA Rx -  8    BB CC DD EE FF 10 21 32
+     41        41.000 FB  1 1F0000AA Rx -  12   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42
+     42        42.000 FD  1     0456 Rx -  0    
+     43        43.000 FD  1     0456 Rx -  1    67
+     44        44.000 FD  1     0456 Rx -  2    67 78
+     45        45.000 FD  1     0456 Rx -  3    67 78 89
+     46        46.000 FD  1     0456 Rx -  4    67 78 89 9A
+     47        47.000 FD  1     0456 Rx -  5    67 78 89 9A AB
+     48        48.000 FD  1     0456 Rx -  6    67 78 89 9A AB BC
+     49        49.000 FD  1     0456 Rx -  7    67 78 89 9A AB BC CD
+     50        50.000 FD  1     0456 Rx -  8    67 78 89 9A AB BC CD DE
+     51        51.000 FD  1     0456 Rx -  9    67 78 89 9A AB BC CD DE EF 00 11 22
+     52        52.000 FD  1     0456 Rx -  10   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66
+     53        53.000 FD  1     0456 Rx -  11   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA
+     54        54.000 FD  1     0456 Rx -  12   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE
+     55        55.000 FD  1     0456 Rx -  13   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76
+     56        56.000 FD  1     0456 Rx -  14   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86
+     57        57.000 FD  1     0456 Rx -  15   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96
+     58        58.000 FB  1     0456 Rx -  0    
+     59        59.000 FB  1     0456 Rx -  1    67
+     60        60.000 FB  1     0456 Rx -  2    67 78
+     61        61.000 FB  1     0456 Rx -  3    67 78 89
+     62        62.000 FB  1     0456 Rx -  4    67 78 89 9A
+     63        63.000 FB  1     0456 Rx -  5    67 78 89 9A AB
+     64        64.000 FB  1     0456 Rx -  6    67 78 89 9A AB BC
+     65        65.000 FB  1     0456 Rx -  7    67 78 89 9A AB BC CD
+     66        66.000 FB  1     0456 Rx -  8    67 78 89 9A AB BC CD DE
+     67        67.000 FB  1     0456 Rx -  9    67 78 89 9A AB BC CD DE EF 00 11 22
+     68        68.000 FB  1     0456 Rx -  10   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66
+     69        69.000 FB  1     0456 Rx -  11   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA
+     70        70.000 FB  1     0456 Rx -  12   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE
+     71        71.000 FB  1     0456 Rx -  13   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76
+     72        72.000 FB  1     0456 Rx -  14   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86
+     73        73.000 FB  1     0456 Rx -  15   67 78 89 9A AB BC CD DE EF 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96
+     74        74.000 FD  1 1F0000AA Rx -  0    
+     75        75.000 FD  1 1F0000AA Rx -  1    BB
+     76        76.000 FD  1 1F0000AA Rx -  2    BB CC
+     77        77.000 FD  1 1F0000AA Rx -  3    BB CC DD
+     78        78.000 FD  1 1F0000AA Rx -  4    BB CC DD EE
+     79        79.000 FD  1 1F0000AA Rx -  5    BB CC DD EE FF
+     80        80.000 FD  1 1F0000AA Rx -  6    BB CC DD EE FF 10
+     81        81.000 FD  1 1F0000AA Rx -  7    BB CC DD EE FF 10 21
+     82        82.000 FD  1 1F0000AA Rx -  8    BB CC DD EE FF 10 21 32
+     83        83.000 FD  1 1F0000AA Rx -  9    BB CC DD EE FF 10 21 32 43 54 65 76
+     84        84.000 FD  1 1F0000AA Rx -  10   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA
+     85        85.000 FD  1 1F0000AA Rx -  11   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE
+     86        86.000 FD  1 1F0000AA Rx -  12   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42
+     87        87.000 FD  1 1F0000AA Rx -  13   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA
+     88        88.000 FD  1 1F0000AA Rx -  14   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96 A7 B8 C9 DA
+     89        89.000 FD  1 1F0000AA Rx -  15   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96 A7 B8 C9 DA EB FC 0D 1E 2F 40 51 62 73 84 95 A6 B7 C8 D9 EA
+     90        90.000 FB  1 1F0000AA Rx -  0    
+     91        91.000 FB  1 1F0000AA Rx -  1    BB
+     92        92.000 FB  1 1F0000AA Rx -  2    BB CC
+     93        93.000 FB  1 1F0000AA Rx -  3    BB CC DD
+     94        94.000 FB  1 1F0000AA Rx -  4    BB CC DD EE
+     95        95.000 FB  1 1F0000AA Rx -  5    BB CC DD EE FF
+     96        96.000 FB  1 1F0000AA Rx -  6    BB CC DD EE FF 10
+     97        97.000 FB  1 1F0000AA Rx -  7    BB CC DD EE FF 10 21
+     98        98.000 FB  1 1F0000AA Rx -  8    BB CC DD EE FF 10 21 32
+     99        99.000 FB  1 1F0000AA Rx -  9    BB CC DD EE FF 10 21 32 43 54 65 76
+    100       100.000 FB  1 1F0000AA Rx -  10   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA
+    101       101.000 FB  1 1F0000AA Rx -  11   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE
+    102       102.000 FB  1 1F0000AA Rx -  12   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42
+    103       103.000 FB  1 1F0000AA Rx -  13   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA
+    104       104.000 FB  1 1F0000AA Rx -  14   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96 A7 B8 C9 DA
+    105       105.000 FB  1 1F0000AA Rx -  15   BB CC DD EE FF 10 21 32 43 54 65 76 87 98 A9 BA CB DC ED FE 0F 20 31 42 53 64 75 86 97 A8 B9 CA DB EC FD 0E 1F 30 41 52 63 74 85 96 A7 B8 C9 DA EB FC 0D 1E 2F 40 51 62 73 84 95 A6 B7 C8 D9 EA
+    106       106.000 RR  1     0321 Rx -  0    
+    107       107.000 RR  1     0321 Rx -  1    
+    108       108.000 RR  1     0321 Rx -  4    
+    109       109.000 RR  1     0321 Rx -  8    
+    110       110.000 RR  1  1ABCDE0 Rx -  0    
+    111       111.000 RR  1  1ABCDE0 Rx -  1    
+    112       112.000 RR  1  1ABCDE0 Rx -  4    
+    113       113.000 RR  1  1ABCDE0 Rx -  8    

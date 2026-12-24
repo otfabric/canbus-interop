@@ -3,7 +3,7 @@
 # Build context: the repository root (make image-scapy).
 
 ARG BASE_REGISTRY=docker.io/library
-FROM ${BASE_REGISTRY}/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753
+FROM ${BASE_REGISTRY}/python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2
 
 ARG ADAPTER_VERSION=dev
 ENV UPSTREAM_REVISION=e2e35c07bce2f40e7513e1b29a6d300d5329dbc3 \

@@ -18,7 +18,7 @@ RUN cargo build --release --locked \
            && mkdir -p "/out/crates/$n" && cp "$l" "/out/crates/$n/"; done; \
        done; true
 
-FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8
+FROM ${BASE_REGISTRY}/debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 ARG ADAPTER_VERSION=dev
 ENV UPSTREAM_VERSION=4.0.0 \
     UPSTREAM_REVISION=cfa0d101a8c2fbaed1d5d1e7e11eb6fbdcfc30bd \

@@ -148,7 +148,8 @@ lossless both ways). Result
 `{"type":"result","operation":"log-convert","input":"...","output":"...","frames":<n>}`
 (`frames`: frames handed to the writer). Files go through a mounted
 directory. What each format keeps is measured in
-[LOG_FORMATS.md](LOG_FORMATS.md): only BLF and `.jsonl` are lossless.
+[LOG_FORMATS.md](LOG_FORMATS.md): only BLF,
+candump `.log` (timestamps to the microsecond) and `.jsonl` are lossless.
 
 ### slcan interfaces (pythoncan)
 

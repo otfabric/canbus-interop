@@ -6,6 +6,42 @@ versions.yaml: the Release workflow builds and self-tests every image
 natively on amd64 and arm64, pushes `<image>:vX.Y.Z-<arch>`, joins them into
 the multi-arch `<image>:vX.Y.Z` and publishes the release with the digests.
 
+## v0.8.0
+
+**Date:** 2026-12-24
+**Previous release:** v0.7.1
+
+Container contract 1.4 unchanged. The Python references move to cantools
+46.0.0 and python-can 4.7.0; python-can keeps more of a frame in its log
+files, so the committed readings in `fixtures/logs` change.
+
+### Changed
+
+- **python-can 4.6.1 to 4.7.0** (`pythoncan`, and as the bus layer of
+  `pythoncanisotp` and `cantools`). Its TRC writer now writes remote and
+  CAN FD frames (it skipped them with a warning), its ASC reader returns a
+  CAN FD frame without data as a CAN FD frame (it returned a remote one),
+  and its candump format keeps the requested DLC of remote frames and the
+  content of error frames. `docs/LOG_FORMATS.md` is measured again.
+- **Consumers of `fixtures/logs`:** regenerated with python-can 4.7.0.
+  `frames.trc` and `trc.read.jsonl` hold all 114 frames instead of 18, the
+  remote and CAN FD ones included; 0-byte CAN FD frames in `asc.read.jsonl`
+  are no longer `"remote":true`; `frames.asc` gives its start time with
+  three millisecond digits. `frames.jsonl` and the BLF files are unchanged.
+- **cantools 45.1.1 to 46.0.0.** Every `dbc` scenario has the same result as
+  before; the two accepted differences of cantools remain and point at the
+  new commit.
+- The base images (`debian:bookworm-slim`, `python:3.12-slim-bookworm`) are
+  pinned to their current digests.
+- `own/go-canbus` (not in this release) builds against go-canbus v0.15.0
+  locally; the image takes the latest go-canbus release, as before.
+
+### Fixed
+
+- `make selftest-raw`, `-isotp`, `-dbc` and `-logs` ran nothing: they were
+  declared phony, and make does not search a pattern rule for a phony target.
+
+---
 ## v0.7.1
 
 **Date:** 2026-11-16

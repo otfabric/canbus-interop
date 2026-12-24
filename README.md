@@ -20,11 +20,11 @@ trusts a result against it.
 | Adapter | Upstream | Version | Language | Licence | What it exercises | Operations |
 |---------|----------|---------|----------|---------|-------------------|------------|
 | `canutils` | [linux-can/can-utils](https://github.com/linux-can/can-utils) | v2025.01 | C | GPL-2.0-only OR BSD-3-Clause | Kernel `CAN_RAW` (cansend, candump, canplayer); **kernel `CAN_ISOTP`** (isotpsend, isotprecv) | send, receive, capture, replay, isotp-send, isotp-receive |
-| `pythoncan` | [python-can](https://github.com/hardbyte/python-can) | 4.6.1 | Python | LGPL-3.0-only | Kernel `CAN_RAW` through Python's socket module; **slcan** (serial-line CAN) through pyserial; python-can's log readers/writers (candump, Vector ASC and BLF, PEAK TRC, CSV) | send, receive, capture, replay, log-convert |
+| `pythoncan` | [python-can](https://github.com/hardbyte/python-can) | 4.7.0 | Python | LGPL-3.0-only | Kernel `CAN_RAW` through Python's socket module; **slcan** (serial-line CAN) through pyserial; python-can's log readers/writers (candump, Vector ASC and BLF, PEAK TRC, CSV) | send, receive, capture, replay, log-convert |
 | `socketcanrs` | [socketcan-rs](https://github.com/socketcan-rs/socketcan-rs) (crate `socketcan`) | 4.0.0 | Rust | MIT | Kernel `CAN_RAW` through libc/socket2 | send, receive |
 | `scapy` | [Scapy](https://github.com/secdev/scapy) | 2.8.0 | Python | GPL-2.0-only | Kernel `CAN_RAW` (NativeCANSocket) with Scapy's own frame codec | send, receive |
 | `pythoncanisotp` | [python-can-isotp](https://github.com/pylessard/python-can-isotp) | 2.0.7 | Python | MIT | **Userspace ISO-TP** state machine over python-can | isotp-send, isotp-receive |
-| `cantools` | [cantools](https://github.com/cantools/cantools) | 45.1.1 | Python | MIT | DBC and AUTOSAR ARXML parser, signal codec | decode, encode |
+| `cantools` | [cantools](https://github.com/cantools/cantools) | 46.0.0 | Python | MIT | DBC and AUTOSAR ARXML parser, signal codec | decode, encode |
 | `canmatrix` | [canmatrix](https://github.com/ebroecker/canmatrix) | 1.3.3 | Python | BSD-2-Clause | DBC/KCD/ARXML parser and signal codec | decode, encode, convert (KCD, ARXML → DBC) |
 
 Capabilities per image (CAN FD, BRS, ESI, remote frames, filters, ISO-TP
@@ -60,10 +60,10 @@ selftest-dbc` runs everything that does not need a CAN interface.
 Use a published image directly:
 
 ```sh
-docker run --rm --network host ghcr.io/otfabric/canbus-interop-canutils:v0.7.1 \
+docker run --rm --network host ghcr.io/otfabric/canbus-interop-canutils:v0.8.0 \
     receive --interface vcan0 --count 1 --fd
 echo '{"id":291,"fd":true,"brs":true,"len":12,"data":"000102030405060708090a0b"}' |
-    docker run --rm -i --network host ghcr.io/otfabric/canbus-interop-socketcanrs:v0.7.1 send --fd
+    docker run --rm -i --network host ghcr.io/otfabric/canbus-interop-socketcanrs:v0.8.0 send --fd
 ```
 
 CAN interfaces belong to a network namespace and ordinary Docker networks do
