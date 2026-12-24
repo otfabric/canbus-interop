@@ -10,7 +10,7 @@
 # pip installs (--require-hashes). revision is the upstream commit of the
 # release, for reference.
 
-interop_version: "0.7.1"
+interop_version: "0.8.0"
 contract_version: "1.4"          # docs/CONTAINER_CONTRACT.md; documents carry schemaVersion "1.0"
 fixture_schema: "1.0"            # schemas/frame.schema.json, schemas/encode-input.schema.json
 
@@ -34,13 +34,13 @@ own_implementations:
     build: "own/go-canbus"
 
 base_images:
-  python: "python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753"
-  debian: "debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8"
+  python: "python:3.12-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2"
+  debian: "debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c"
   rust: "rust:1.95-slim-bookworm@sha256:d7482085ff5b415f84dba5647ae71606650bdef00db7aeb69f4b3d170c3e4082"
   # Used by own/go-canbus (otfabric) only, as GOLANG_DIGEST and DEBIAN_DIGEST
   # build arguments of its Dockerfile; multi-arch indexes.
-  golang: "golang:1.27.2-trixie@sha256:e58d6f83b3416618d8bcac2b3dde1b7f7e3c4a77d25e88637f8bbae81536c48d"
-  debian_trixie: "debian:trixie-slim@sha256:f6b08b09a05725f9431502d3b5714f5c4576e82c1a84fa1debe0c24a7e0c3ec4"
+  golang: "golang:1.27.2-trixie@sha256:47667934874913a449b96faa7ef4777fa285d9ec29126ee80ed61c45b7cccf0e"
+  debian_trixie: "debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979"
 
 # Tools of the workflows and the Makefile, installed or pulled at exactly these
 # versions: Python packages from requirements-dev.txt (pip install -r) or as
@@ -71,9 +71,9 @@ implementations:
     upstream: "python-can"
     repository: "https://github.com/hardbyte/python-can"
     package: "python-can"
-    version: "4.6.1"               # latest release (2025-08-12)
-    revision: "702ec3eb79530b9242a1167c049cfe2cfec235e5"
-    wheel_sha256: "17f95255868a95108dcfcb90565a684dad32d5a3ebb35afd14f739e18c84ff6c"   # python_can-4.6.1-py3-none-any.whl
+    version: "4.7.0"               # latest release (2026-12-19)
+    revision: "397cd0cf296bf4500c1a746adf6a8575bb9f5dcd"
+    wheel_sha256: "b0f0c35ee05389ba5069feff6b061e9d430afb92f20f0209edf56dcffc3f167b"   # python_can-4.7.0-py3-none-any.whl
     license: "LGPL-3.0-only"
     language: "Python"
     stack: "Linux kernel CAN_RAW through Python's socket module; slcan (serial-line CAN) through pyserial 3.5"
@@ -118,7 +118,7 @@ implementations:
     wheel_sha256: "28d155dec1c640bf32771fb4e271323d777158ab130372724a8b7b82aca66a7c"   # can_isotp-2.0.7-py3-none-any.whl
     license: "MIT"
     language: "Python"
-    stack: "Userspace ISO-TP state machine over python-can 4.6.1 (CAN_RAW)"
+    stack: "Userspace ISO-TP state machine over python-can 4.7.0 (CAN_RAW)"
     roles: [isotp-send, isotp-receive]
     published: true
 
@@ -127,9 +127,9 @@ implementations:
     upstream: "cantools"
     repository: "https://github.com/cantools/cantools"
     package: "cantools"
-    version: "45.1.1"              # latest release (2026-10-27)
-    revision: "fcf23da23c165d9b3a2d7a7d56133d237efb37a2"
-    wheel_sha256: "065e9073832b4226471802ab389d614f3792151d49245d0192933d0d69577f8e"   # cantools-45.1.1-py3-none-any.whl
+    version: "46.0.0"              # latest release (2026-12-14)
+    revision: "eea4d5588f2f011cda040f77b0f7c069de8047df"
+    wheel_sha256: "2eba8f8f6c10f63b74f5efb8c94ec544470d8618f3493593a53b17fd632038c5"   # cantools-46.0.0-py3-none-any.whl
     license: "MIT"
     language: "Python"
     stack: "DBC/ARXML parser and signal codec"

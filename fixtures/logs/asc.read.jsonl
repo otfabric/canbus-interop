@@ -1,5 +1,5 @@
 {"id": 0, "extended": false, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.000000"}
-{"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.001000"}
+{"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.001000"}
 {"id": 801, "extended": false, "fd": false, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.002000"}
 {"id": 0, "extended": true, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.003000"}
 {"id": 0, "extended": false, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 1, "data": "11", "timestamp": "1700000000.004000"}
@@ -15,7 +15,7 @@
 {"id": 801, "extended": false, "fd": false, "brs": false, "esi": false, "remote": true, "error": false, "len": 8, "data": "", "timestamp": "1700000000.014000"}
 {"id": 291, "extended": true, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 3, "data": "344556", "timestamp": "1700000000.015000"}
 {"id": 0, "extended": false, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 4, "data": "11223344", "timestamp": "1700000000.016000"}
-{"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.017000"}
+{"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.017000"}
 {"id": 28036576, "extended": true, "fd": false, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.018000"}
 {"id": 291, "extended": true, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 7, "data": "3445566778899a", "timestamp": "1700000000.019000"}
 {"id": 0, "extended": false, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 5, "data": "1122334455", "timestamp": "1700000000.020000"}
@@ -31,16 +31,16 @@
 {"id": 28036576, "extended": true, "fd": false, "brs": false, "esi": false, "remote": true, "error": false, "len": 8, "data": "", "timestamp": "1700000000.030000"}
 {"id": 536870911, "extended": true, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 1, "data": "10", "timestamp": "1700000000.031000"}
 {"id": 0, "extended": false, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 8, "data": "1122334455667788", "timestamp": "1700000000.032000"}
-{"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.033000"}
+{"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.033000"}
 {"id": 536870911, "extended": true, "fd": false, "brs": false, "esi": false, "remote": false, "error": false, "len": 5, "data": "1021324354", "timestamp": "1700000000.034000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 4, "data": "bbccddee", "timestamp": "1700000000.035000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 8, "data": "bbccddeeff102132", "timestamp": "1700000000.036000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 24, "data": "bbccddeeff102132435465768798a9bacbdcedfe0f203142", "timestamp": "1700000000.037000"}
-{"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.038000"}
+{"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.038000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 4, "data": "bbccddee", "timestamp": "1700000000.039000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 8, "data": "bbccddeeff102132", "timestamp": "1700000000.040000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 24, "data": "bbccddeeff102132435465768798a9bacbdcedfe0f203142", "timestamp": "1700000000.041000"}
-{"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.042000"}
+{"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.042000"}
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 1, "data": "67", "timestamp": "1700000000.043000"}
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 2, "data": "6778", "timestamp": "1700000000.044000"}
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 3, "data": "677889", "timestamp": "1700000000.045000"}
@@ -56,7 +56,7 @@
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 32, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff10213243546576", "timestamp": "1700000000.055000"}
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 48, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff102132435465768798a9bacbdcedfe0f20314253647586", "timestamp": "1700000000.056000"}
 {"id": 1110, "extended": false, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 64, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff102132435465768798a9bacbdcedfe0f2031425364758697a8b9cadbecfd0e1f30415263748596", "timestamp": "1700000000.057000"}
-{"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.058000"}
+{"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.058000"}
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 1, "data": "67", "timestamp": "1700000000.059000"}
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 2, "data": "6778", "timestamp": "1700000000.060000"}
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 3, "data": "677889", "timestamp": "1700000000.061000"}
@@ -72,7 +72,7 @@
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 32, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff10213243546576", "timestamp": "1700000000.071000"}
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 48, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff102132435465768798a9bacbdcedfe0f20314253647586", "timestamp": "1700000000.072000"}
 {"id": 1110, "extended": false, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 64, "data": "6778899aabbccddeef00112233445566778899aabbccddeeff102132435465768798a9bacbdcedfe0f2031425364758697a8b9cadbecfd0e1f30415263748596", "timestamp": "1700000000.073000"}
-{"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.074000"}
+{"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.074000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 1, "data": "bb", "timestamp": "1700000000.075000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 2, "data": "bbcc", "timestamp": "1700000000.076000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 3, "data": "bbccdd", "timestamp": "1700000000.077000"}
@@ -88,7 +88,7 @@
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 32, "data": "bbccddeeff102132435465768798a9bacbdcedfe0f2031425364758697a8b9ca", "timestamp": "1700000000.087000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 48, "data": "bbccddeeff102132435465768798a9bacbdcedfe0f2031425364758697a8b9cadbecfd0e1f30415263748596a7b8c9da", "timestamp": "1700000000.088000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": false, "esi": false, "remote": false, "error": false, "len": 64, "data": "bbccddeeff102132435465768798a9bacbdcedfe0f2031425364758697a8b9cadbecfd0e1f30415263748596a7b8c9daebfc0d1e2f405162738495a6b7c8d9ea", "timestamp": "1700000000.089000"}
-{"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": true, "error": false, "len": 0, "data": "", "timestamp": "1700000000.090000"}
+{"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 0, "data": "", "timestamp": "1700000000.090000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 1, "data": "bb", "timestamp": "1700000000.091000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 2, "data": "bbcc", "timestamp": "1700000000.092000"}
 {"id": 520093866, "extended": true, "fd": true, "brs": true, "esi": false, "remote": false, "error": false, "len": 3, "data": "bbccdd", "timestamp": "1700000000.093000"}

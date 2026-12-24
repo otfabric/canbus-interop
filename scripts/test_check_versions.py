@@ -79,8 +79,8 @@ class CheckVersions(unittest.TestCase):
         self.assertFails("versions.yaml: scapy has neither source_sha256 nor wheel_sha256")
 
     def test_a_wheel_hash_that_requirements_txt_does_not_list(self):
-        self.edit("versions.yaml", r'(wheel_sha256: ")17f9', r"\g<1>0000")
-        self.assertFails("wheel_sha256 of pythoncan (versions.yaml) is not a hash of python-can==4.6.1")
+        self.edit("versions.yaml", r'(wheel_sha256: ")b0f0', r"\g<1>0000")
+        self.assertFails("wheel_sha256 of pythoncan (versions.yaml) is not a hash of python-can==4.7.0")
 
     def test_a_crate_checksum_that_is_not_source_sha256(self):
         self.edit("adapters/socketcanrs/Cargo.lock",

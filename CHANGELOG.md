@@ -2,6 +2,12 @@
 
 Release notes with details: [RELEASE.md](RELEASE.md).
 
+## v0.8.0
+
+Contract 1.4 unchanged. cantools 46.0.0, python-can 4.7.0 (its TRC, ASC and
+candump formats keep more of a frame: `fixtures/logs` regenerated), current
+base images; `make selftest-<suite>` runs again.
+
 ## v0.7.1
 
 Contract 1.4 unchanged. The Python images install only hash-pinned wheels
